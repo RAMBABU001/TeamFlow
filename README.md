@@ -140,10 +140,7 @@ TeamFlow aims to simplify project planning and execution by allowing teams to or
 
 ## Responsive UI
 
-- Mobile Friendly
-- Tablet Friendly
-- Desktop Friendly
-- Material UI Design
+- Responsive design for Mobile, Tablet, and Desktop devices
 
 ---
 
@@ -165,7 +162,7 @@ TeamFlow aims to simplify project planning and execution by allowing teams to or
 
 - Node.js
 - Express.js
-- MongoDB
+- MongoDB Atlas
 - Mongoose
 - JWT
 - bcryptjs
@@ -180,24 +177,70 @@ TeamFlow aims to simplify project planning and execution by allowing teams to or
 ```
 TeamFlow
 │
-├── frontend
-│   ├── components
-│   ├── pages
-│   ├── context
-│   ├── api
-│   ├── layouts
-│   └── routes
-│
 ├── backend
-│   ├── controllers
-│   ├── models
-│   ├── routes
-│   ├── middleware
-│   ├── utils
-│   ├── config
-│   └── uploads
+│   ├── src
+│   │   ├── config
+│   │   │   ├── cloudinary.js
+│   │   │   └── db.js
+│   │   │
+│   │   ├── controllers
+│   │   │   ├── authController.js
+│   │   │   ├── projectController.js
+│   │   │   ├── taskController.js
+│   │   │   ├── dashboardController.js
+│   │   │   ├── notificationController.js
+│   │   │   ├── commentController.js
+│   │   │   ├── attachmentController.js
+│   │   │   ├── activityController.js
+│   │   │   ├── memberController.js
+│   │   │   ├── profileController.js
+│   │   │   ├── searchController.js
+│   │   │   └── rcaController.js
+│   │   │
+│   │   ├── middleware
+│   │   │   ├── authMiddleware.js
+│   │   │   └── upload.js
+│   │   │
+│   │   ├── models
+│   │   │   ├── User.js
+│   │   │   ├── Project.js
+│   │   │   ├── Task.js
+│   │   │   ├── Notification.js
+│   │   │   ├── Comment.js
+│   │   │   ├── Attachment.js
+│   │   │   ├── Activity.js
+│   │   │   ├── Member.js
+│   │   │   └── RCA.js
+│   │   │
+│   │   ├── routes
+│   │   ├── utils
+│   │   ├── app.js
+│   │   └── server.js
+│   │
+│   ├── package.json
+│   └── .env
 │
-└── README.md
+├── frontend
+│   ├── src
+│   │   ├── api
+│   │   ├── assets
+│   │   ├── components
+│   │   ├── context
+│   │   ├── layouts
+│   │   ├── pages
+│   │   ├── routes
+│   │   ├── styles
+│   │   ├── theme
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── public
+│   ├── package.json
+│   └── vite.config.js
+│
+├── README.md
+└── .gitignore
+
 ```
 
 ---
@@ -319,15 +362,17 @@ CLOUDINARY_API_SECRET=your_api_secret
 - CI/CD Pipeline
 - Unit Testing
 - Performance Optimization
+- Role-based Permission Management
+- Real-time Team Collaboration
 
 ---
 
-# Author
+## Author
 
 **Ram Babu**
 
-B.Tech Information Technology
+B.Tech in Information Technology
 
 Full Stack Developer
 
-TeamFlow Project
+GitHub: https://github.com/RAMBABU001
